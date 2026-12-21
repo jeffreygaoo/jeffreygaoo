@@ -1,25 +1,6 @@
-### Hi there 👋
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeffreygaoo&show_icons=true&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=jeffreygaoo" />
+</p>
 
-<!--
-**ZarkBruce/ZarkBruce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- ✍🏻 
-- 📚 
-- 💻
-- 💼
-- 🧐 
--->
-
-- 🔭 I’m currently working as a QA member.
-- 🌱 I’m currently learning Math & Deep Learning.
-- ✍🏻 I writes my own thoughts in my [personal blog](https://jeffreygaoo.github.io/)
+![Profile views](https://komarev.com/ghpvc/?username=jeffreygaoo&color=brightgreen)
